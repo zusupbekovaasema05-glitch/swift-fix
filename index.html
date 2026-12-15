@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift Fix - Ремонт телефонов</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- шапка -->
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo"><span class="logo-bg">SWIFT FIX</span></div>
+            <nav class="nav">
+                <a href="#services">Услуги</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contacts">Контактная информация</a>
+            </nav>
+            <div class="auth-block">
+                <button class="btn-text" id="open-login">Войти</button>
+                <button class="btn-text" id="open-register">Регистрация</button>
+                <a href="tel:+79835235534" class="phone-link">+7(983)-523-55-34</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- главный экран -->
+    <section class="hero" id="hero-section">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <h1 id="hero-title">Ремонт телефонов любой сложности</h1>
+                <p id="hero-subtitle">Восстановите свою мобильную жизнь в мгновение ока!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- БРЕНДЫ -->
+    <section class="brands container fade-in-section">
+        <h2 class="section-title">Выберите модель вашего устройства</h2>
+        <div class="brands__grid">
+            <div class="brand-card" data-brand="samsung">
+                <div class="brand-logo brand-logo--samsung">SAMSUNG<br>Galaxy</div>
+                <span>Samsung</span>
+            </div>
+            <div class="brand-card" data-brand="google">
+                <div class="brand-logo brand-logo--google">G</div>
+                <span>Google<br>Pixel</span>
+            </div>
+            <div class="brand-card" data-brand="oneplus">
+                <div class="brand-logo brand-logo--oneplus">1+</div>
+                <span>OnePlus</span>
+            </div>
+            <div class="brand-card" data-brand="xiaomi">
+                <div class="brand-logo brand-logo--xiaomi">mi</div>
+                <span>Xiaomi</span>
+            </div>
+            <div class="brand-card" data-brand="apple">
+                <div class="brand-logo brand-logo--apple"><i class="fa-brands fa-apple"></i></div>
+                <span>Apple<br>iPhone</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- НЕТ ПОДХОДЯЩЕГО БРЕНДА -->
+    <section class="callback-section container fade-in-section">
+        <h2 class="section-title callback-title">Нет подходящего бренда?</h2>
+        <div class="callback-box callback-box--compact">
+            <p class="callback-box__text">Напишите модель вашего устройства,<br>мы вам обязательно позвоним</p>
+            <form id="callback-form" class="inline-form">
+                <input type="text" name="device" placeholder="Модель вашего устройства" required>
+                <input type="text" name="name" placeholder="Ваше имя" pattern="[А-Яа-яЁёA-Za-z\s]+" title="Только буквы" required>
+                <input type="tel" name="phone" placeholder="Ваш номер телефона" pattern="[0-9\-\+\(\)\s]{10,18}" title="Только цифры" required>
+                <button type="submit" class="btn-submit">Отправить</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ПРАЙС-ЛИСТ -->
+    <section class="pricing container fade-in-section" id="services">
+        <h2 class="section-title">Сколько стоит ремонт телефона?</h2>
+        <div class="table-wrapper">
+            <table class="pricing-table">
+                <thead>
+                    <tr><th>Услуга</th><th>Цена</th><th>Заказать</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Диагностика</td><td>Бесплатно</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Замена дисплея</td><td>от 589 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Замена аккумулятора (батареи)</td><td>от 349 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Замена задней крышки</td><td>от 289 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Замена корпуса</td><td>от 499 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Замена порта зарядки</td><td>от 419 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Замена стекла камеры</td><td>от 349 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Замена основной (задней) камеры</td><td>от 349 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Замена фронтальной (передней) камеры</td><td>от 399 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Прошивка телефона</td><td>от 249 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Разблокировка телефона</td><td>от 249 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Сбор/разбор</td><td>от 1490 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Восстановление после попадания влаги</td><td>от 1390 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                    <tr><td>Восстановление материнской платы/компонентов</td><td>от 1390 руб.</td><td><button class="btn-book">Записаться</button></td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- БЛОК ЗАПИСИ -->
+    <section class="callback-section container fade-in-section">
+        <div class="callback-box callback-box--wide">
+            <h2>Записаться на ремонт</h2>
+            <form id="callback-form-main" class="callback-form">
+                <div class="callback-form__row">
+                    <input type="text" name="name" placeholder="Ваше имя" pattern="[А-Яа-яЁёA-Za-z\s]+" title="Только буквы" required>
+                    <input type="text" name="device" placeholder="Модель вашего устройства" required>
+                    <input type="tel" name="phone" placeholder="Ваш номер телефона" pattern="[0-9\-\+\(\)\s]{10,18}" title="Только цифры" required>
+                </div>
+                <textarea name="problem" placeholder="Что случилось с телефоном?" rows="2" required></textarea>
+                <button type="submit" class="btn-submit">Записаться</button>
+            </form>
+
+            <h3 class="callback-box__subtitle">Или напишите нам в мессенджер</h3>
+            <div class="social-icons">
+                <a href="#" class="social-icon social-icon--labeled">
+                    <i class="fa-brands fa-telegram"></i>
+                    <span>Telegram</span>
+                </a>
+                <a href="#" class="social-icon social-icon--labeled">
+                    <i class="fa-brands fa-vk"></i>
+                    <span>Вконтакте</span>
+                </a>
+                <a href="#" class="social-icon social-icon--labeled">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="protection container fade-in-section">
+        <h2 class="section-title">Полная защита вашего телефона</h2>
+        <div class="protection-box">
+            <div class="protection-img">
+                <img src="img/fdtyghn.jpg" alt="Защита">
+            </div>
+            <div class="protection-text">
+                <h3>Спасём от повторного посещения</h3>
+                <p>После ремонта в нашем сервисе установим на ваше устройство защитное стекло в подарок</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="reviews container fade-in-section" id="reviews">
+        <h2 class="section-title">Отзывы наших клиентов</h2>
+        <div class="reviews__grid">
+            <div class="review-card">
+                <div class="review-header"><img src="img/1отзыв.jpg" alt="User"><div><h4>Иван</h4><p>хорошее качество работы</p></div></div>
+                <div class="review-footer"><div class="stars">★★★★★</div><span>15.03.2023</span></div>
+            </div>
+            <div class="review-card">
+                <div class="review-header"><img src="img/отзыв 2.jpg" alt="User"><div><h4>Кто</h4><p>Выполнили работу быстро, но мастер сказал что я небережно пользуюсь телефоном.</p></div></div>
+                <div class="review-footer"><div class="stars">★★★★☆</div><span>27.02.2023</span></div>
+            </div>
+            <div class="review-card hidden-review">
+                <div class="review-header"><img src="img/отзыв3.jpg" alt="User"><div><h4>Алексей</h4><p>Заменили экран за 30 минут. Очень доволен!</p></div></div>
+                <div class="review-footer"><div class="stars">★★★★★</div><span>10.04.2023</span></div>
+            </div>
+            <div class="review-card hidden-review">
+                <div class="review-header"><img src="img/отзыв4.jpg" alt="User"><div><h4>Мария</h4><p>Спасли телефон после воды. Думала, что все, конец.</p></div></div>
+                <div class="review-footer"><div class="stars">★★★★★</div><span>02.05.2023</span></div>
+            </div>
+            <div class="review-card hidden-review">
+                <div class="review-header"><img src="img/отзыв5.jpg" alt="User"><div><h4>Дмитрий</h4><p>Нормально сделали, но ждал запчасть 2 дня.</p></div></div>
+                <div class="review-footer"><div class="stars">★★★★☆</div><span>18.05.2023</span></div>
+            </div>
+            <div class="review-card hidden-review">
+                <div class="review-header"><img src="img/отзыв6.jpg" alt="User"><div><h4>Елена</h4><p>Вежливый персонал, удобное расположение.</p></div></div>
+                <div class="review-footer"><div class="stars">★★★★★</div><span>22.05.2023</span></div>
+            </div>
+        </div>
+        <button class="btn-outline" id="btn-more-reviews">Ещё отзывы</button>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="contacts container fade-in-section" id="contacts">
+        <h2 class="section-title">Как с нами связаться?</h2>
+        <div class="contacts__inner">
+            <div class="contacts-info">
+                <p><strong>Мы находимся по адресу:</strong><br>г. Тюмень, ул. Туполева 3</p>
+                <p><strong>Наш номер телефона:</strong><br><a href="tel:+79835235534">+7(983)-523-55-34</a></p>
+                <p><strong>Электронная почта:</strong><br><a href="mailto:swift-fix@gmail.com">swift-fix@gmail.com</a></p>
+                <p><strong>Режим работы:</strong><br>Без выходных с 10:00 до 22:00</p>
+            </div>
+            <div class="contacts-form">
+                <h3>Напишите нам</h3>
+                <p>Ответим в ближайшее время</p>
+                <form id="contact-form">
+                    <input type="text" name="name" placeholder="Ваше имя" pattern="[А-Яа-яЁёA-Za-z\s]+" title="Только буквы" required>
+                    <input type="tel" name="phone" placeholder="Номер телефона" pattern="[0-9\-\+\(\)\s]{10,18}" title="Только цифры" required>
+                    <textarea name="question" placeholder="Интересующий вас вопрос" rows="4" required></textarea>
+                    <button type="submit" class="btn-submit">Отправить вопрос</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="socials">
+            <h3>Наши социальные сети</h3>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-vk"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <div class="map-container">
+            <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A1a2b3c4d5e6f7g8h9i0j&source=constructor" width="100%" height="400" frameborder="0"></iframe>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="logo"><span class="logo-bg">SWIFT FIX</span></div>
+            <p>Не нашли что искали? Напишите нам, и мы вам поможем!</p>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-vk"></i></a>
+                <a href="#" class="social-icon"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- МОДАЛЬНЫЕ ОКНА -->
+    <div class="modal" id="modal-login">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Авторизация</h2>
+            <form id="login-form">
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Пароль (мин. 6 символов)" minlength="6" required>
+                <button type="submit" class="btn-submit">Войти</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-register">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Регистрация</h2>
+            <form id="register-form">
+                <input type="text" name="name" placeholder="Ваше имя" pattern="[А-Яа-яЁёA-Za-z\s]+" title="Только буквы" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Пароль (мин. 6 символов)" minlength="6" required>
+                <button type="submit" class="btn-submit">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-callback">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Записаться на ремонт</h2>
+            <form id="repair-form">
+                <input type="text" name="name" placeholder="Ваше имя" pattern="[А-Яа-яЁёA-Za-z\s]+" title="Только буквы" required>
+                <input type="text" name="device" placeholder="Модель устройства" required>
+                <input type="tel" name="phone" placeholder="Номер телефона" pattern="[0-9\-\+\(\)\s]{10,18}" title="Только цифры" required>
+                <textarea name="problem" placeholder="Что случилось с телефоном?" rows="3" required></textarea>
+                <button type="submit" class="btn-submit">Записаться</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-success">
+        <div class="modal-content modal-content--success">
+            <span class="close-btn">&times;</span>
+            <p class="success-text">Отлично!<br>Перезвоним вам в течение получаса</p>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
